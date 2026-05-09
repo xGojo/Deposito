@@ -13,6 +13,7 @@ public class Deposito {
         System.out.println("El saldo actual es " + saldoActual);
 
         operaciones(cuenta1);
+        System.out.println("Operaciones realizadas correctamente.");
 
         saldoActual = cuenta1.estado();
         System.out.println("El saldo actual es " + saldoActual);
